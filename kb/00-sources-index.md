@@ -19,7 +19,7 @@
 | 11 | `11-optimize-chatgpt-perplexity.md` | Novara Labs | https://novaralabs.tech/blog/how-to-optimize-content-chatgpt-perplexity |
 | 12 | `12-structured-data-seo-geo.md` | Digidop | https://www.digidop.com/blog/structured-data-secret-weapon-seo |
 | 13 | `13-video-youtube-geo.md` | TODO | Planned: YouTube/video GEO (Perplexity cites YouTube 13.9%, Google AI 18.8%) |
-| 14 | `14-product-review-schema-gnp.md` | TODO | Planned: Product/Review/NGO schema for nonprofit review platform |
+| 14 | `14-product-review-schema.md` | TODO | Planned: Product/Review/NGO schema for nonprofit review platform |
 
 ## Additional References (Not Downloaded)
 

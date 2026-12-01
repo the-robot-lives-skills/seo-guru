@@ -66,7 +66,7 @@ Allow: `GPTBot`, `ChatGPT-User`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`
 3. **Article/BlogPosting** -- author, dates, publisher for citation attribution
 4. **BreadcrumbList** -- hierarchy and topical context
 5. **HowTo** -- step-by-step guides
-6. **Review/AggregateRating** -- for review platforms like GNP
+6. **Review/AggregateRating** -- for review platforms like AcmeReviews
 
 ## Content Structure Rules
 

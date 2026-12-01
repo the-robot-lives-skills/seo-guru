@@ -11,13 +11,13 @@ allowed-tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
 
 ## Purpose
 
-Audit, optimize, and generate SEO/GEO/AEO content for the GreatNonprofits platform. Operates in four modes across three pillars: crawlability, structure, authority.
+Audit, optimize, and generate SEO/GEO/AEO content for the AcmeReviews platform. Operates in four modes across three pillars: crawlability, structure, authority.
 
 > **Inputs:** read `marketing-overview.yaml` at the product repo root if present (schema: [references/shared/marketing-overview-schema.md](references/shared/marketing-overview-schema.md)) — product identity, positioning, and audiences inform keyword intent and generated copy; don't overwrite marketing-owned fields — propose changes.
 
 ## Project Context
 
-The worked examples, file paths, and domain references use **GreatNonprofits (GNP)** as the working client. When operating on a different project, substitute that project's domain, repository paths, and deploy locations for the GNP equivalents -- the audit checklists, priority order, and output format are client-agnostic.
+The worked examples, file paths, and domain references use **AcmeReviews (a nonprofit review platform)** as the working client. When operating on a different project, substitute that project's domain, repository paths, and deploy locations for the AcmeReviews equivalents -- the audit checklists, priority order, and output format are client-agnostic.
 
 ## CLAUDE.md Compliance
 
@@ -63,7 +63,7 @@ Read `kb/summary.md` from the skill's base directory (provided when the skill is
 | `kb/11-optimize-chatgpt-perplexity.md` | Step-by-step implementation with time estimates |
 | `kb/12-structured-data-seo-geo.md` | Structured data for dual SEO+GEO |
 | `kb/13-video-youtube-geo.md` | *(planned)* YouTube/video GEO optimization |
-| `kb/14-product-review-schema-gnp.md` | *(planned)* Product/Review/NGO schema for GNP |
+| `kb/14-product-review-schema.md` | *(planned)* Product/Review/NGO schema for AcmeReviews |
 
 ## Invocation
 
@@ -124,9 +124,9 @@ Implement changes. For each, state pillar, platforms, impact, priority. Follow t
 ## Mode 3: GENERATE
 
 Create SEO/GEO-optimized artifacts:
-- JSON-LD schema templates for GNP content types
+- JSON-LD schema templates for AcmeReviews content types
 - robots.txt with AI crawler allow rules
-- llms.txt for GreatNonprofits
+- llms.txt for AcmeReviews
 - FAQ sections optimized for AI extraction
 - Content briefs structured for dual SEO+GEO scoring
 
@@ -139,7 +139,7 @@ Output an actionable measurement plan with executable commands where possible:
 grep -i "gptbot\|claudebot\|perplexitybot" /var/log/nginx/access.log | tail -20
 
 # Check robots.txt
-curl -s https://greatnonprofits.org/robots.txt | grep -i "gptbot\|claudebot\|perplexity"
+curl -s https://example-nonprofit-reviews.org/robots.txt | grep -i "gptbot\|claudebot\|perplexity"
 
 # GA4 referral sources to check
 # Filter by: chat.openai.com, perplexity.ai, gemini.google.com, copilot.microsoft.com
@@ -152,9 +152,9 @@ Metrics to track:
 - **Crawler Activity**: AI bot user agents in server/CDN logs
 - **Freshness Score**: page ages vs 13-week decay threshold
 
-## GNP Context
+## Example Client Context
 
-GreatNonprofits is a nonprofit review platform. Architecture: Vue/Vite SSR frontend (good -- AI crawlers can read it), Django backend API, WordPress CMS blog.
+AcmeReviews is a nonprofit review platform. Architecture: Vue/Vite SSR frontend (good -- AI crawlers can read it), Django backend API, WordPress CMS blog.
 
 **High-value schema types:**
 - `NGO` for nonprofit profiles (with `nonprofitStatus` from `NonprofitType` enumeration)
@@ -163,15 +163,15 @@ GreatNonprofits is a nonprofit review platform. Architecture: Vue/Vite SSR front
 - `BreadcrumbList` for category > cause > nonprofit hierarchy
 - `WebSite` with `SearchAction` for search functionality
 
-**File locations** (verify via `docs/PROJ-LAYOUT.summary.md` -- or the active project's equivalent layout doc; GNP paths shown below):
+**File locations** (verify via the active project's layout doc; example paths shown below):
 
 | What | Where |
 |------|-------|
 | robots.txt | WordPress root or NGINX ingress in `helm/` |
 | llms.txt | Same as robots.txt -- served from domain root |
-| JSON-LD schema | Django templates in `repos/gnp-backend/`, WordPress theme for blog |
-| Vue SSR meta | `repos/gnp-frontend/` SSR entry point |
-| Helm values | `helm/gnp-frontend/values.yaml`, `helm/gnp-backend/values.yaml` |
+| JSON-LD schema | Django templates in `repos/acme-backend/`, WordPress theme for blog |
+| Vue SSR meta | `repos/acme-frontend/` SSR entry point |
+| Helm values | `helm/acme-frontend/values.yaml`, `helm/acme-backend/values.yaml` |
 
 ## Output Format
 

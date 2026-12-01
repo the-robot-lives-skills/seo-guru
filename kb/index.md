@@ -84,4 +84,4 @@
 | File | Topic | Why |
 |------|-------|-----|
 | `13-video-youtube-geo.md` | YouTube/video optimization for AI citation | Perplexity cites YouTube 13.9%, Google AI cites YouTube 18.8% -- major citation source with zero KB coverage |
-| `14-product-review-schema-gnp.md` | Product/Review/NGO schema examples for GNP | Core use case (nonprofit review platform) needs specific schema implementation guidance |
+| `14-product-review-schema.md` | Product/Review/NGO schema examples for AcmeReviews | Core use case (nonprofit review platform) needs specific schema implementation guidance |
